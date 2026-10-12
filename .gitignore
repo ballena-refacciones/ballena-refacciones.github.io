@@ -1,0 +1,23 @@
+# Repo público del cotizador: solo se suben estos archivos (ballena/web/publica_cotizador.py, ARCHIVOS).
+*
+!privacidad/
+!index.html
+!.nojekyll
+!.gitignore
+!README.md
+!robots.txt
+!vista.jpg
+!sitemap.xml
+!404.html
+!CNAME
+!logo.svg
+!favicon.ico
+!icon-192.png
+!orden.js
+!privacidad/index.html
+!parte/
+!parte/*/
+!parte/*/index.html
+!media/
+!media/linkedin/
+!media/linkedin/*.mp4
