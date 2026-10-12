@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cotizador.ballena.com.mx/sitemap.xml
